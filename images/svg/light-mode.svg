@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <g id="light-mode" transform="translate(-2 -2)">
+    <path id="Path_9534" data-name="Path 9534" d="M16,5a1,1,0,0,0,1-1V3a1,1,0,1,0-2,0V4A1,1,0,0,0,16,5Z" fill="#fff"/>
+    <path id="Path_9535" data-name="Path 9535" d="M16,27a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V28A1,1,0,0,0,16,27Z" fill="#fff"/>
+    <path id="Path_9536" data-name="Path 9536" d="M29,15H28a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Z" fill="#fff"/>
+    <path id="Path_9537" data-name="Path 9537" d="M4,15H3a1,1,0,0,0,0,2H4a1,1,0,0,0,0-2Z" fill="#fff"/>
+    <path id="Path_9538" data-name="Path 9538" d="M24.485,6.1l-.707.707a1,1,0,1,0,1.414,1.414l.708-.706A1,1,0,0,0,24.485,6.1Z" fill="#fff"/>
+    <path id="Path_9539" data-name="Path 9539" d="M6.808,23.778l-.708.707A1,1,0,1,0,7.515,25.9l.707-.707a1,1,0,1,0-1.414-1.415Z" fill="#fff"/>
+    <path id="Path_9540" data-name="Path 9540" d="M25.192,23.778a1,1,0,1,0-1.414,1.414l.707.708A1,1,0,0,0,25.9,24.485Z" fill="#fff"/>
+    <path id="Path_9541" data-name="Path 9541" d="M6.808,8.222A1,1,0,1,0,8.222,6.808L7.515,6.1A1,1,0,0,0,6.1,7.515Z" fill="#fff"/>
+    <path id="Ellipse_460" data-name="Ellipse 460" d="M8.75,2A6.75,6.75,0,1,0,15.5,8.75,6.758,6.758,0,0,0,8.75,2m0-2A8.75,8.75,0,1,1,0,8.75,8.75,8.75,0,0,1,8.75,0Z" transform="translate(7.25 7)" fill="#fff"/>
+  </g>
+</svg>
